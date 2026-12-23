@@ -15,6 +15,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0016-3sum-closest](https://github.com/Vinitsharma29/LeetCode/tree/master/0016-3sum-closest) |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/Vinitsharma29/LeetCode/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0075-sort-colors](https://github.com/Vinitsharma29/LeetCode/tree/master/0075-sort-colors) |
+| [0125-valid-palindrome](https://github.com/Vinitsharma29/LeetCode/tree/master/0125-valid-palindrome) |
 ## Sorting
 |  |
 | ------- |
@@ -32,4 +33,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0075-sort-colors](https://github.com/Vinitsharma29/LeetCode/tree/master/0075-sort-colors) |
+## String
+|  |
+| ------- |
+| [0125-valid-palindrome](https://github.com/Vinitsharma29/LeetCode/tree/master/0125-valid-palindrome) |
 <!---LeetCode Topics End-->
