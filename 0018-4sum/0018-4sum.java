@@ -14,9 +14,10 @@ class Solution {
                 int l = nums.length-1;
 
                 while(j<l){
-                    List<Integer> temp = new ArrayList<>();
+                    
                     long s =(long) nums[i]+nums[k]+nums[j]+nums[l];
                     if(s==target){
+                        List<Integer> temp = new ArrayList<>();
                         temp.add(nums[i]);
                         temp.add(nums[k]);
                         temp.add(nums[j]);
